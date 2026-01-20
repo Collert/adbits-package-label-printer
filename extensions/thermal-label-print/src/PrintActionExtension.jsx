@@ -33,6 +33,14 @@ function Extension() {
                 name
                 firstName
               }
+              billingAddress {
+                name
+                firstName
+              }
+              customer {
+                firstName
+                displayName
+              }
             }
           }
         `, {
@@ -56,9 +64,13 @@ function Extension() {
         // Backend URL hosted on Coolify
         const BACKEND_URL = 'https://w4go0s04kw8000kw0gooowo0.hosting.adpit.space';
 
-        // Get first name from shipping address
+        // Get first name with fallbacks: shipping → customer → billing → default
         const firstName = orderData.shippingAddress?.firstName || 
-                          orderData.shippingAddress?.name?.split(' ')[0] || 
+                          orderData.shippingAddress?.name?.split(' ')[0] ||
+                          orderData.customer?.firstName ||
+                          orderData.customer?.displayName?.split(' ')[0] ||
+                          orderData.billingAddress?.firstName || 
+                          orderData.billingAddress?.name?.split(' ')[0] ||
                           'Customer';
 
         // Build the print URL
