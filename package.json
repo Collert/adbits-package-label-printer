@@ -1,0 +1,28 @@
+{
+  "name": "adbits-package-label-printer",
+  "version": "1.0.0",
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "shopify": "shopify",
+    "build": "shopify app build",
+    "dev": "concurrently \"node app/server.js\" \"shopify app dev\"",
+    "dev:server": "node app/server.js",
+    "info": "shopify app info",
+    "generate": "shopify app generate",
+    "deploy": "shopify app deploy"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2",
+    "cors": "^2.8.5",
+    "express": "^4.22.1"
+  },
+  "trustedDependencies": [
+    "@shopify/plugin-cloudflare"
+  ],
+  "author": "mytyb",
+  "private": true,
+  "workspaces": [
+    "extensions/*"
+  ]
+}

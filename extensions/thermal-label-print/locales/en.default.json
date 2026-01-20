@@ -1,0 +1,12 @@
+{
+  "name": "Print package label",
+  "loading": "Loading...",
+  "loadingOrder": "Loading order data...",
+  "errorTitle": "Error",
+  "labelInfoTitle": "Thermal Label",
+  "labelInfoBody": "Ready to print shipping label for order {{orderName}}",
+  "printSettings": "Print Settings",
+  "labelCount": "Number of Labels",
+  "labelSizeInfo": "Labels are formatted for 4x6 inch thermal printers (e.g., DYMO, Zebra, Brother)",
+  "shippingPreview": "Ship To"
+}

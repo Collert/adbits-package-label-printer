@@ -1,0 +1,11 @@
+{
+  "loading": "Chargement...",
+  "loadingOrder": "Chargement des données de commande...",
+  "errorTitle": "Erreur",
+  "labelInfoTitle": "Étiquette thermique",
+  "labelInfoBody": "Prêt à imprimer l'étiquette d'expédition pour la commande {{orderName}}",
+  "printSettings": "Paramètres d'impression",
+  "labelCount": "Nombre d'étiquettes",
+  "labelSizeInfo": "Les étiquettes sont formatées pour les imprimantes thermiques 4x6 pouces (ex: DYMO, Zebra, Brother)",
+  "shippingPreview": "Livrer à"
+}
